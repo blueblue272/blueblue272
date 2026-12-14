@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Ruibing Hou 👋
 
-<!--
-**blueblue272/blueblue272** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📢 GitHub Account Update
 
-Here are some ideas to get you started:
+I no longer have access to my previous GitHub account (`blue-blue272`).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+All publicly released source code associated with my previous publications is now available under this account (`blueblue272`).
+
+If you are looking for the code referenced in any of my papers, please visit [my repositories](https://github.com/blueblue272?tab=repositories).
+
+All future code releases and updates will also be published here.
+
+Thank you for your understanding and interest in my research!
